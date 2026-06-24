@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aaron Josephred Gárate Salas — CV</title>
+<style>
+  :root {
+    --color-primary: #1a3a5c;
+    --color-accent: #2d6a9f;
+    --color-text: #2b2b2b;
+    --color-muted: #5a6675;
+    --color-line: #d9e0e7;
+    --color-bg: #f4f6f9;
+    --color-card: #ffffff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: var(--color-text);
+    background: var(--color-bg);
+    line-height: 1.55;
+    font-size: 15px;
+    padding: 40px 20px;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--color-card);
+    box-shadow: 0 6px 28px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  /* Header */
+  header {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    color: #fff;
+    padding: 38px 48px 30px;
+  }
+
+  header h1 {
+    font-size: 2.1rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    margin-bottom: 6px;
+  }
+
+  header .role {
+    font-size: 1.05rem;
+    font-weight: 500;
+    opacity: 0.95;
+    margin-bottom: 16px;
+  }
+
+  header .contact {
+    font-size: 0.9rem;
+    opacity: 0.92;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  header .contact span { white-space: nowrap; }
+
+  header .contact a {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  }
+
+  header .contact a:hover { border-bottom-color: #fff; }
+
+  /* Content */
+  main { padding: 34px 48px 44px; }
+
+  section { margin-bottom: 30px; }
+  section:last-child { margin-bottom: 0; }
+
+  h2 {
+    font-size: 1.15rem;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid var(--color-accent);
+  }
+
+  /* Experience */
+  .job { margin-bottom: 22px; }
+  .job:last-child { margin-bottom: 0; }
+
+  .job h3 {
+    font-size: 1.02rem;
+    color: var(--color-text);
+    font-weight: 700;
+  }
+
+  .job .meta {
+    font-size: 0.88rem;
+    color: var(--color-muted);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .job ul { list-style: none; }
+
+  .job ul li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 5px;
+    font-size: 0.93rem;
+  }
+
+  .job ul li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--color-accent);
+  }
+
+  .tech { color: var(--color-muted); }
+  strong { color: var(--color-primary); }
+
+  /* Skills */
+  .skills-list { list-style: none; }
+
+  .skills-list li {
+    margin-bottom: 8px;
+    font-size: 0.93rem;
+  }
+
+  /* Education / Additional */
+  .simple-list { list-style: none; }
+
+  .simple-list li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 7px;
+    font-size: 0.93rem;
+  }
+
+  .simple-list li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--color-accent);
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; font-size: 12px; }
+    .page { box-shadow: none; border-radius: 0; max-width: 100%; }
+    header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+
+  @media (max-width: 600px) {
+    header, main { padding-left: 24px; padding-right: 24px; }
+    header h1 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Aaron Josephred Gárate Salas</h1>
+    <div class="role">Ingeniero en Informática | Desarrollador Full Stack</div>
+    <div class="contact">
+      <span>Rancagua, Región VI, Chile</span>
+      <span>+56 9 8903 7953</span>
+      <span>agarate@outlook.cl</span>
+      <span><a href="https://linkedin.com/in/aaron-j-garate-salas-343613244">LinkedIn</a></span>
+    </div>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Perfil Profesional</h2>
+      <p>Ingeniero en Informática con experiencia en el ciclo completo de desarrollo de software. Especializado en la construcción de soluciones backend y frontend utilizando tecnologías como <strong>Java (Spring Boot), PHP, JavaScript (Node.js/Express)</strong> y servicios de nube (<strong>GCP</strong>). Trayectoria en proyectos del sector financiero, retail y auditoría de sistemas. Enfocado en la aplicación de metodologías ágiles, diseño de microservicios y la integración de herramientas de <strong>inteligencia artificial</strong> para la optimización de procesos de desarrollo.</p>
+    </section>
+
+    <section>
+      <h2>Experiencia Profesional</h2>
+
+      <div class="job">
+        <h3>Desarrollador Backend / Full Stack | SENTRA (Remoto)</h3>
+        <div class="meta">Santiago, Chile | Ene 2025 – Jun 2026</div>
+        <ul>
+          <li>Proyecto <strong>log_siem (Auditoría de Logs):</strong> Diseño y desarrollo de plataforma de análisis y auditoría de logs con <strong>JavaScript/TypeScript</strong>.</li>
+          <li>Proyecto <strong>Modernización Tecnológica (Banco BCI):</strong> Desarrollo de microservicios backend en entornos transaccionales.</li>
+          <li>Migración hacia arquitecturas contenerizadas y automatización de despliegues.</li>
+          <li class="tech"><strong>Tecnologías:</strong> Angular 17, Node.js, Express, MongoDB, Java, Spring Boot, Kubernetes, Jenkins, CI/CD, GitHub, Jira, Confluence, MySQL.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Desarrollador Frontend y Backend | Procesac</h3>
+        <div class="meta">Santiago, Chile | Ago 2020 – Dic 2024</div>
+        <ul>
+          <li>Liderazgo técnico en proyectos web para Fundación Integra.</li>
+          <li>Optimización de bases de datos y lógica de negocio.</li>
+          <li class="tech"><strong>Tecnologías:</strong> PHP, CodeIgniter, JavaScript, jQuery, MySQL, Bootstrap.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Full Stack Developer | Cell IT</h3>
+        <div class="meta">Santiago, Chile | Mar 2017 – Jun 2020</div>
+        <ul>
+          <li>Microservicios y componentes web para Banco Falabella y Falabella Seguros.</li>
+          <li>Configuración de pipelines CI/CD y aprovisionamiento en GCP.</li>
+          <li class="tech"><strong>Tecnologías:</strong> Java, Spring Boot, Angular, GCP, Oracle, SQL, JavaScript, jQuery, Scrum, Jira.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Desarrollador Full Stack | Transportes Cargo Pacífico</h3>
+        <div class="meta">Rancagua, Chile | Jul 2013 – Ene 2017</div>
+        <ul>
+          <li>Desarrollo de aplicaciones internas móviles y web para gestión logística.</li>
+          <li>Mantenimiento de bases de datos y soporte de infraestructura.</li>
+          <li class="tech"><strong>Tecnologías:</strong> Java, PHP, Python, JavaScript, MySQL, SQL Server.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Desarrollador Web | Factura en Línea</h3>
+        <div class="meta">Santiago, Chile | Ene 2011 – Jun 2013</div>
+        <ul>
+          <li>Reestructuración y migración de plataforma de facturación electrónica.</li>
+          <li class="tech"><strong>Tecnologías:</strong> PHP, Symfony, Java, JavaScript, jQuery, MySQL, DHTMLX, CSS.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Analista Desarrollador | Adessa Falabella</h3>
+        <div class="meta">Santiago, Chile | Feb 2008 – Dic 2010</div>
+        <ul>
+          <li>Desarrollo de procesos batch y módulos de consulta para intranet corporativa.</li>
+          <li class="tech"><strong>Tecnologías:</strong> Java, JSP, Oracle, JDeveloper, Linux, Struts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Habilidades Técnicas</h2>
+      <ul class="skills-list">
+        <li><strong>Lenguajes de Programación:</strong> Java, PHP, JavaScript, TypeScript, Python, SQL</li>
+        <li><strong>Frameworks y Librerías:</strong> Spring Boot, Angular (17), Node.js, Express, CodeIgniter, Symfony, Struts, jQuery, Bootstrap</li>
+        <li><strong>Bases de Datos:</strong> MySQL, MongoDB, Oracle, MS SQL Server, PostgreSQL</li>
+        <li><strong>Cloud, DevOps &amp; Infraestructura:</strong> GCP, Kubernetes, Jenkins, Docker, CI/CD, Git, GitHub</li>
+        <li><strong>Inteligencia Artificial &amp; Herramientas:</strong> IA, Claude, Gemini, OpenCode, Antigravity</li>
+        <li><strong>Metodologías y Herramientas:</strong> Scrum, Jira, Confluence, JDeveloper</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Educación</h2>
+      <ul class="simple-list">
+        <li><strong>Ingeniería en Informática</strong> – Instituto Profesional IACC (Titulado 2024)</li>
+        <li><strong>Técnico en Análisis de Sistemas</strong> – Instituto Profesional AIEP (Titulado 2005)</li>
+        <li><strong>Ingeniería Civil en Computación</strong> – Universidad de Talca (Cursado hasta 2001)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Información Adicional</h2>
+      <ul class="simple-list">
+        <li><strong>Idiomas:</strong> Español (Nativo)</li>
+        <li><strong>Licencia de Conducir:</strong> Clase B</li>
+        <li><strong>Disponibilidad:</strong> A convenir según período de transición</li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
